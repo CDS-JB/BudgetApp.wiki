@@ -16,6 +16,9 @@ Should be able to select your own budget - the app should then tell you how much
 Could connect to open banking api to retrieve bank balances and direct debits which have already been deducted (users should be able to choose manual or Open Banking mode).  
 Could connect accounts of partners together.
 
+* Calendar?
+* Graphs for reporting?
+
 ### Implementation of the user-interface.
 **What does it look like?**  
 **Have you thought about ideas in UI design?**   
