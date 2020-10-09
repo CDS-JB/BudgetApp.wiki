@@ -19,5 +19,5 @@ Page to allow user to tweak settings as well as change their details (email addr
 ### Admin functionality?
 Page to allow admins to view info for different users
 
-### About page?
+### About us page?
 Info about the team
