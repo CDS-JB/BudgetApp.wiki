@@ -1,14 +1,14 @@
 ## Signup/in
-Allows users to sign up or sign in to the site, user data stored in database.
+Allows users to sign up or sign in to the site, user data stored in database.<br />
 Potentially integrate with google or facebook account?
 
 ## Dashboard
-Main page of the site once user has logged in. Has some key information as well as links to other areas of the site.
+Main page of the site once user has logged in. Has some key information as well as links to other areas of the site.<br />
 Potentially merge with other pages (Main budget page). Potentially some nice graphs and charts
 
 ## Budgeting page
-Lets user add income and expenditure and calculates their budget. Can be sorted by one off payments or yearly/monthly/weekly recurring income/expenditure. 
-Sub pages for incoming and outgoing catagories. 
+Lets user add income and expenditure and calculates their budget. Can be sorted by one off payments or yearly/monthly/weekly recurring income/expenditure. <br />
+Sub pages for incoming and outgoing catagories. <br />
 Possibly link to open banking api?
 
 ## Settings and user details
