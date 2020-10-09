@@ -11,7 +11,7 @@ Lets user add income and expenditure and calculates their budget. Can be sorted 
 Sub pages for incoming and outgoing catagories. 
 Possibly link to open banking api?
 
-## Settings and User Details
+## Settings and user details
 Page to allow user to tweak settings as well as change their details (email address, linked accounts etc)
 
 ## Admin functionality?
