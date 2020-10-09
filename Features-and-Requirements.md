@@ -7,7 +7,8 @@ Main page of the site once user has logged in. Has some key information as well 
 Potentially merge with other pages (Main budget page). Potentially some nice graphs and charts
 
 ## Budgeting page
-Lets user add income and expenditure and calculates their budget. Can be sorted by one off payments or yearly/monthly/weekly recurring income/expenditure. <br />
+Let user add income and expenditure and calculates their budget.<br />
+Can be sorted by one off payments or yearly/monthly/weekly recurring income/expenditure. <br />
 Sub pages for incoming and outgoing catagories. <br />
 Possibly link to open banking api?
 
