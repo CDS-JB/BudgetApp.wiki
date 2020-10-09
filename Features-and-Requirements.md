@@ -14,7 +14,7 @@ Sub pages for incoming and outgoing catagories. <br />
 Possibly link to open banking api?
 
 ### Settings and user details
-Page to allow user to tweak settings as well as change their details (email address, linked accounts etc)
+Page to allow user to tweak settings or themes as well as change their details (email address, linked accounts etc)
 
 ### Admin functionality?
 Page to allow admins to view info for different users
