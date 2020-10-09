@@ -1,6 +1,6 @@
 ## Signup/in
 Allows users to sign up or sign in to the site, user data stored in database.
-\nPotentially integrate with google or facebook account?
+Potentially integrate with google or facebook account?
 
 ## Dashboard
 Main page of the site once user has logged in. Has some key information as well as links to other areas of the site.
