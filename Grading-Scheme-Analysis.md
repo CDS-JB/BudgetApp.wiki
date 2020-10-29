@@ -15,18 +15,18 @@ For mobile tabs could be sidebar menu options instead.
 Nu languages used - Javascript with vue framework, bootstrap CSS, Mongo DB.
 
 ### Implementation of the business logic
-_**How have you implemented your business logic?**_
-**Do you prototype the most important/interesting/challenging parts of it?**
-_**Have you tried alternative approaches - and can we see them?**_
+_**How have you implemented your business logic?**_  
+**Do you prototype the most important/interesting/challenging parts of it?**  
+_**Have you tried alternative approaches - and can we see them?**_  
 
 
 ### User authentication, authorisation etc.
-**Did you think about this?**
-**How is it done?**
-**What technologies have you used here?**
+**Did you think about this?**  
+**How is it done?**  
+**What technologies have you used here?**  
 
-Currently frontend sessions via javascript
-_To confirm with Mykhaylo how this done/technologies to be used_
+Currently frontend sessions via javascript  
+_To confirm with Mykhaylo how this done/technologies to be used_  
 
 ### The data model  
 _**Is it suitable?**_  
@@ -45,16 +45,16 @@ _**Have you submitted documentation rather than useful design?**_
 _How does design and documentation differ? Is this actually wireframes?_  
 
 ### Your understanding of your code
-**Do you understand the code that you have written?**
-**Can you discuss the ways in which you implemented it?**
-**Do you understand any limitations that your approach imposes?**
+**Do you understand the code that you have written?**  
+**Can you discuss the ways in which you implemented it?**  
+**Do you understand any limitations that your approach imposes?**  
 
 Comments should be written next to code to demonstrate we understand it as there will be no handover.  
 Implementation methods and limitations will need to be in documentation as again, no handover.  
 
 ### Social capital
-**How much did each of you contribute?**
-**How is that evidenced?**
+**How much did each of you contribute?**  
+**How is that evidenced?**  
 
 Git commits  
 Social capital page shows a general breakdown  
