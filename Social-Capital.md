@@ -4,8 +4,9 @@ Features and Wiki - 60% JP|40% JB
 Grading Scheme Analysis - JB  
 Setting up the project - JP  
 
-### Wireframes
-TF
+### Documentation
+Wireframes - TF  
+Excel version and calculation planning - JB
 
 ## Implementation
 ### Initial Setup
