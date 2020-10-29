@@ -1,6 +1,6 @@
 ## Design
 ### Wiki
-Features and Wiki - 60% JP|40% JB  
+Features and Wiki - 60% JP| 40% JB  
 Grading Scheme Analysis - JB  
 Setting up the project - JP  
 
