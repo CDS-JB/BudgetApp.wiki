@@ -49,12 +49,12 @@ _How does design and documentation differ? Is this actually wireframes?_
 **Can you discuss the ways in which you implemented it?**
 **Do you understand any limitations that your approach imposes?**
 
-Comments should be written next to code to demonstrate we understand it as there will be no handover.
-Implementation methods and limitations will need to be in documentation as again, no handover.
+Comments should be written next to code to demonstrate we understand it as there will be no handover.  
+Implementation methods and limitations will need to be in documentation as again, no handover.  
 
 ### Social capital
 **How much did each of you contribute?**
 **How is that evidenced?**
 
-Git commits
-May be worth having a document saying who did what
+Git commits  
+Social capital page shows a general breakdown  
