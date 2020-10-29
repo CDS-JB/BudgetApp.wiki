@@ -32,7 +32,7 @@ _To confirm with Mykhaylo how this done/technologies to be used_
 _**Is it suitable?**_  
 _What makes a suitable data model?_  
 _**Simple or overkill**_  
-_What is too simple and what is overkill?__  
+_What is too simple and what is overkill?_  
 _**How do you map the model onto the code?**_  
 _How should you?_  
 
