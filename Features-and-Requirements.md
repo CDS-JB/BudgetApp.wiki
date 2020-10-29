@@ -22,7 +22,7 @@ Page to allow admins to view info for different users
 ### About us page?
 Info about the team
 
-##Requirements
+## Requirements
 Must support weekly income and outcome.  
 Must support irregular income and outcome.  
 Must be able to choose between weekly budget and monthly budget.  
