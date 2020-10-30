@@ -15,9 +15,9 @@ For mobile tabs could be sidebar menu options instead.
 Nu languages used - Javascript with vue framework, bootstrap CSS, Mongo DB.
 
 ### Implementation of the business logic
-_**How have you implemented your business logic?**_  
+**How have you implemented your business logic?**  
 **Do you prototype the most important/interesting/challenging parts of it?**  
-_**Have you tried alternative approaches - and can we see them?**_  
+**Have you tried alternative approaches - and can we see them?**  
 
 
 ### User authentication, authorisation etc.
