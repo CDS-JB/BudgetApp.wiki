@@ -19,3 +19,6 @@ Backend - JP
 
 ### CSS
 TF  
+
+### Database
+MongoDB Cloud Database setup - JB
