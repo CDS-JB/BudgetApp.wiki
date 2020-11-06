@@ -9,6 +9,9 @@ client.connect(err => {
   client.close();  
 });  
 
+Shouldn't need to URL encode, but just in case:  
+https://docs.atlas.mongodb.com/troubleshoot-connection/#special-characters-in-connection-string-password
+
 Replace <password> with the password for the <username> user. Replace <dbname> with the name of the database that connections will use by default.  
 Ensure any option params are URL encoded.
 
