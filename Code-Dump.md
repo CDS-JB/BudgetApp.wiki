@@ -1,3 +1,17 @@
+Mongo DB official connection code for node.js
+
+const MongoClient = require('mongodb').MongoClient;  
+const uri = "mongodb+srv://<username>:<password>@budgetapp.qombv.mongodb.net/<dbname>?retryWrites=true&w=majority";  
+const client = new MongoClient(uri, { useNewUrlParser: true });  
+client.connect(err => {  
+  const collection = client.db("test").collection("devices");  
+  // perform actions on the collection object  
+  client.close();  
+});  
+
+Replace <password> with the password for the <username> user. Replace <dbname> with the name of the database that connections will use by default.  
+Ensure any option params are URL encoded.
+
 MongoDB left join equivalent:
 
 `{`  
