@@ -1,3 +1,6 @@
+Mongo DB Connection String:
+mongodb+srv://Admin:$HU3002943@budgetapp.qombv.mongodb.net/test
+
 Mongo DB official connection code for node.js
 ```
 const MongoClient = require('mongodb').MongoClient;  
