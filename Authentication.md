@@ -4,4 +4,8 @@ The following diagram illustrates the process of creating sessions on the front-
 
 ![BudgetApp Login Diagram](https://user-images.githubusercontent.com/48589485/98250404-47b7f080-1f6f-11eb-95fd-62470c3499e3.png)
 
-_More detail to follow..._
+### Client-Side Authentication
+
+The client-side authentication uses the _[vue-session](https://github.com/victorsferreira/vue-session)_ package...
+
+### Server-Side Authentication
