@@ -12,6 +12,7 @@ Excel version and calculation planning - JB
 ### Initial Setup
 GitHub area - JB  
 Installation of vue.js - MM  
+Calculations - JB
 
 ### Authentication
 Frontend - MM  
@@ -22,3 +23,4 @@ TF
 
 ### Database
 MongoDB Cloud Database setup - JB
+Import of data - JB
